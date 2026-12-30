@@ -23,3 +23,25 @@ This repository is for license-compatible macOS compatibility and graphics/runti
 ## Licensing
 
 Any integration must remain GPLv3-compatible and preserve upstream notices. No game content is included.
+
+
+## GoldenGate launcher source
+
+The repository includes a SwiftUI launcher and its Swift package tests.
+The launcher manages local profiles and integrates separately installed
+compatibility runtimes. It does not bundle runtime binaries or game content.
+
+On macOS with Swift 5.9 or newer:
+
+```sh
+swift test
+swift run GoldenGateApp
+```
+
+The optional frame telemetry view reads WinMac log summaries. Missing metrics
+remain unknown. A displayed frame rate does not establish correct rendering
+or playable gameplay.
+
+The source snapshot was previously compiled and tested locally. The full
+interactive game test remains unverified. This repository does not include
+upstream runtime implementations or a completed multi-backend integration.
